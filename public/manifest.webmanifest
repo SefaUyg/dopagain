@@ -1,0 +1,17 @@
+{
+  "name": "DopaGain",
+  "short_name": "DopaGain",
+  "description": "Gambling recovery and dopamine management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0c12",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0c0c12;
+  --foreground: #e8e8f0;
+  --dopa-indigo: #6366f1;
+  --dopa-emerald: #10b981;
+  --dopa-coral: #e07a8a;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(99, 102, 241, 0.18), transparent),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(16, 185, 129, 0.1), transparent),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(224, 122, 138, 0.06), transparent);
+  background-attachment: fixed;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
